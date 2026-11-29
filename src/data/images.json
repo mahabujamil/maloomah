@@ -1127,6 +1127,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Moon_phases_and_visible_features.jpg"
   },
+  "planet-mars-facts": {
+    "alt": {
+      "ar": "صور لكوكب المريخ الأحمر التقطها تلسكوب هابل الفضائي تظهر قلنسوته القطبية",
+      "en": "Hubble Space Telescope views of the red planet Mars showing its polar ice cap"
+    },
+    "title": "Hubble Globes of Mars",
+    "creator": "David Crisp and the WFPC2 Science Team (Jet Propulsion Laboratory/California Institute of Technology)",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Hubble_Globes_of_Mars.jpg"
+  },
   "receiver-iptv-server-codes": {
     "alt": {
       "ar": "أطباق لاقطة كثيرة على أسطح منازل مدينة عربية قديمة",
@@ -1319,6 +1331,18 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Volunteers_Planting_Trees_on_the_Ankeny_National_Wildlife_Refuge_-_DPLA_-_34d3d852428a6bd0c316855d00d1d8ea.jpg"
   },
+  "school-radio-about-water": {
+    "alt": {
+      "ar": "قطرة ماء تسقط على سطح ماء أزرق وتصنع دوائر متموجة",
+      "en": "A water drop falling onto a blue water surface, making ripples"
+    },
+    "title": "Water drop impact on a water-surface",
+    "creator": "Davide Restivo from Aarau, Switzerland",
+    "creatorUrl": "",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Water_drop_impact_on_a_water-surface.jpg"
+  },
   "school-radio-about-winter": {
     "alt": {
       "ar": "أشجار مغطاة بالثلج في فصل الشتاء",
@@ -1342,6 +1366,18 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Crayons_Cont%C3%A9.jpg"
+  },
+  "science-quiz-questions-and-answers": {
+    "alt": {
+      "ar": "مجهر وأنابيب اختبار ودوارق ملونة في مختبر العلوم المدرسي",
+      "en": "A microscope, test tubes and coloured flasks in a school science lab"
+    },
+    "title": "Laboratory equipment",
+    "creator": "Belikov Maxim",
+    "creatorUrl": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laboratory_equipment.jpg"
   },
   "screen-time-for-kids": {
     "alt": {
