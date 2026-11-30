@@ -347,6 +347,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Open_book_with_apples_placed_on_a_wooden_table_in_a_bright_indoor_setting.jpg"
   },
+  "essay-about-school": {
+    "alt": {
+      "ar": "صف دراسي فارغ بمقاعد وطاولات وسبورة بيضاء",
+      "en": "An empty classroom with desks, chairs and a whiteboard"
+    },
+    "title": "Today's a work day",
+    "creator": "Mercedes Steph",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Today%27s_a_work_day.jpg"
+  },
   "essay-about-science": {
     "alt": {
       "ar": "أنابيب اختبار ودوارق ملونة في مختبر علوم مدرسي",
@@ -1271,6 +1283,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Laboratory_equipment_of_modern_chemistry_classroom.jpg"
   },
+  "school-radio-about-sports": {
+    "alt": {
+      "ar": "مضمار جري أحمر في ملعب رياضي مع خطوط المسارات",
+      "en": "A red running track at a sports ground with numbered lanes"
+    },
+    "title": "Running track, Meadowbank - geograph.org.uk - 7657324",
+    "creator": "Richard Webb",
+    "creatorUrl": "",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Running_track,_Meadowbank_-_geograph.org.uk_-_7657324.jpg"
+  },
   "school-radio-about-the-environment": {
     "alt": {
       "ar": "متطوعون يزرعون الأشجار في أرض مفتوحة لحماية البيئة",
@@ -1870,6 +1894,18 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Handwritten_Arabic_Manuscript_of_Canon_Medicinae_-_BuAli_Sina_(Avicenna)_Mausoleum_-_Hamadan_-_Western_Iran_(7423558016).jpg"
+  },
+  "why-do-birds-migrate": {
+    "alt": {
+      "ar": "سرب من طيور الكركي المهاجرة يطير في السماء",
+      "en": "A flock of migrating common cranes flying across the sky"
+    },
+    "title": "Grus grus -migrating north-6a",
+    "creator": "Antonio",
+    "creatorUrl": "",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grus_grus_-migrating_north-6a.jpg"
   },
   "why-does-gold-price-rise": {
     "alt": {
