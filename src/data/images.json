@@ -275,6 +275,18 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Banat_Souad_calligraphy.png"
   },
+  "essay-about-cleanliness": {
+    "alt": {
+      "ar": "يدان مغطاتان برغوة الصابون تحت صنبور الماء أثناء غسلهما",
+      "en": "Hands covered in soap lather being washed under a running tap"
+    },
+    "title": "Water and soap one of the used in Rwanda in prevention of spreading og covid-19",
+    "creator": "Davyimage",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Water_and_soap_one_of_the_used_in_Rwanda_in_prevention_of_spreading_og_covid-19.jpg"
+  },
   "essay-about-friendship": {
     "alt": {
       "ar": "صديقان يرفعان أيديهما فرحاً على تلة عند الغروب",
@@ -923,6 +935,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Blow_of_a_blue_whale_in_the_Arctic_sea.jpg"
   },
+  "largest-desert-in-the-world": {
+    "alt": {
+      "ar": "كثبان رملية وهضاب في الصحراء الغربية بمصر، وهي جزء من الصحراء الكبرى",
+      "en": "Sand and low ridges in Egypt's Western Desert, part of the Sahara"
+    },
+    "title": "Western Desert, Sahara Desert, Egypt",
+    "creator": "Vyacheslav Argenberg",
+    "creatorUrl": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Western_Desert,_Sahara_Desert,_Egypt.jpg"
+  },
   "largest-organ-in-the-human-body": {
     "alt": {
       "ar": "مجسم تشريحي لجسم الإنسان يُظهر الأعضاء الداخلية",
@@ -1210,6 +1234,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Washing_hands_with_soap_(3).jpg"
+  },
+  "school-radio-about-cooperation": {
+    "alt": {
+      "ar": "صف من نمل الأوراق القاطع يحمل قطع الأوراق معاً على حبل، مثال على التعاون في الطبيعة",
+      "en": "A line of leafcutter ants carrying leaf pieces together along a rope, an example of cooperation in nature"
+    },
+    "title": "Leaf cutter ants arp",
+    "creator": "Adrian Pingstone (Arpingstone)",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Leaf_cutter_ants_arp.jpg"
   },
   "school-radio-about-good-manners": {
     "alt": {
