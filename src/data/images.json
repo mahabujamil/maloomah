@@ -287,6 +287,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Water_and_soap_one_of_the_used_in_Rwanda_in_prevention_of_spreading_og_covid-19.jpg"
   },
+  "essay-about-father": {
+    "alt": {
+      "ar": "أب يمسك بيد ابنه وهما يعبران جسراً خشبياً في حديقة",
+      "en": "A father holding his son's hand as they cross a wooden bridge in a park"
+    },
+    "title": "D.C. Booth Historic NFH father son 15 November 2021",
+    "creator": "April Gregory/USFWS",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:D.C._Booth_Historic_NFH_father_son_15_November_2021.png"
+  },
   "essay-about-friendship": {
     "alt": {
       "ar": "صديقان يرفعان أيديهما فرحاً على تلة عند الغروب",
@@ -1847,6 +1859,18 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:First_flight3.jpg"
   },
+  "who-invented-the-computer": {
+    "alt": {
+      "ar": "حاسوب إنياك الضخم يملأ قاعة كاملة بخزائنه وأسلاكه في أربعينيات القرن العشرين",
+      "en": "The room-sized ENIAC computer with its rows of cabinets and cables in the 1940s"
+    },
+    "title": "Glen Beck and Betty Snyder program the ENIAC in building 328 at the Ballistic Research Laboratory",
+    "creator": "Unknown authorUnknown author",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg"
+  },
   "who-invented-the-internet": {
     "alt": {
       "ar": "كابلات شبكة ملوّنة موصولة بمحوّلات إنترنت داخل غرفة خوادم",
@@ -2002,6 +2026,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Large_cloud_over_Mexican_landscape.jpg"
+  },
+  "winter-solstice": {
+    "alt": {
+      "ar": "سماء وردية بعد غروب الشمس فوق جبال مغطاة بالثلج في يوم شتوي قصير",
+      "en": "A pink sky after sunset over snow-covered mountains on a short winter day"
+    },
+    "title": "After sunset ... near Oymyakon in Yakutia .. - Flickr - Maarten Takens",
+    "creator": "Maarten Takens from Emmerich am Rhein, Germany",
+    "creatorUrl": "",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:After_sunset_..._near_Oymyakon_in_Yakutia_.._-_Flickr_-_Maarten_Takens.jpg"
   },
   "youtube-monetization": {
     "alt": {
