@@ -1223,6 +1223,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Fez_rooftops_(4782038228).jpg"
   },
+  "renewable-and-non-renewable-energy": {
+    "alt": {
+      "ar": "ألواح شمسية وتوربين رياح من مصادر الطاقة المتجددة تحت سماء زرقاء",
+      "en": "Solar panels and a wind turbine, two renewable energy sources, under a blue sky"
+    },
+    "title": "CdTe PV array at the National Wind Technology Center (NWTC)",
+    "creator": "Dennis Schroeder",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:CdTe_PV_array_at_the_National_Wind_Technology_Center_(NWTC).jpg"
+  },
   "sahlab-recipe": {
     "alt": {
       "ar": "كوب سحلب ساخن مرشوش بالقرفة",
@@ -1379,6 +1391,18 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Chicago_Burnham_Corridor_Volunteers_planting_(13984713420).jpg"
   },
+  "school-radio-about-the-homeland": {
+    "alt": {
+      "ar": "أشجار زيتون معمّرة في حقل أخضر عند سفح تلال تحت سماء زرقاء",
+      "en": "Old olive trees in a green field at the foot of hills under a blue sky"
+    },
+    "title": "Naxos Olive Groves",
+    "creator": "Bouke ten Cate",
+    "creatorUrl": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Naxos_Olive_Groves.jpg"
+  },
   "school-radio-about-the-teacher": {
     "alt": {
       "ar": "فصل دراسي مرتب فيه سبورة خضراء ومقاعد الطلاب قبل بدء الحصة",
@@ -1486,6 +1510,18 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Laboratory_equipment.jpg"
+  },
+  "scientists-and-inventors-quiz": {
+    "alt": {
+      "ar": "أسطرلاب نحاسي عربي قديم منقوش بالحروف العربية من أدوات العلماء المسلمين",
+      "en": "A historic Arabic brass astrolabe engraved with Arabic script, an instrument used by Muslim scientists"
+    },
+    "title": "Astrolabe of ‘Umar ibn Yusuf ibn ‘Umar ibn ‘Ali ibn Rasul al-Muzaffari",
+    "creator": "Creator:‘Umar ibn Yusuf ibn ‘Umar ibn ‘Ali ibn Rasul al-Muzaffari",
+    "creatorUrl": "",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Astrolabe_of_%E2%80%98Umar_ibn_Yusuf_ibn_%E2%80%98Umar_ibn_%E2%80%98Ali_ibn_Rasul_al-Muzaffari_MET_wb-91.1.535ahh.jpeg"
   },
   "screen-time-for-kids": {
     "alt": {
