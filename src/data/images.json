@@ -323,6 +323,18 @@
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Writing-1209121_1920.jpg"
   },
+  "essay-about-jerash": {
+    "alt": {
+      "ar": "قوس هادريان عند مدخل مدينة جرش الأثرية في الأردن",
+      "en": "Hadrian's Arch at the entrance to the ancient city of Jerash in Jordan"
+    },
+    "title": "Arch of Hadrian (Gerasa, Jerash; Jordan) - قوس هادريان (جرش)",
+    "creator": "Petar Milošević",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arch_of_Hadrian_(Gerasa,_Jerash;_Jordan)_-_%D9%82%D9%88%D8%B3_%D9%87%D8%A7%D8%AF%D8%B1%D9%8A%D8%A7%D9%86_(%D8%AC%D8%B1%D8%B4).jpg"
+  },
   "essay-about-love-of-homeland": {
     "alt": {
       "ar": "تلال خضراء تكسوها أشجار الزيتون تعبّر عن جمال الوطن وأرضه",
@@ -1199,6 +1211,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Moon_phases_and_visible_features.jpg"
   },
+  "phoenician-civilization": {
+    "alt": {
+      "ar": "آثار مدينة جبيل الفينيقية على ساحل البحر المتوسط في لبنان",
+      "en": "Ruins of the Phoenician city of Byblos on the Mediterranean coast of Lebanon"
+    },
+    "title": "Byblos ancient ruins, old Phoenician city of Byblos, Lebanon",
+    "creator": "Vyacheslav Argenberg",
+    "creatorUrl": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Byblos_ancient_ruins,_old_Phoenician_city_of_Byblos,_Lebanon.jpg"
+  },
   "planet-mars-facts": {
     "alt": {
       "ar": "صور لكوكب المريخ الأحمر التقطها تلسكوب هابل الفضائي تظهر قلنسوته القطبية",
@@ -1330,6 +1354,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Empty_classroom_views.jpg"
+  },
+  "school-radio-about-my-school": {
+    "alt": {
+      "ar": "صف مدرسي مرتب بمقاعده وطاولاته ولوحاته الملونة",
+      "en": "A tidy school classroom with desks, chairs and colourful wall displays"
+    },
+    "title": "3A 665",
+    "creator": "Escuela16de17",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:3A_665.jpg"
   },
   "school-radio-about-people-with-disabilities": {
     "alt": {
