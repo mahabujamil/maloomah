@@ -263,6 +263,18 @@
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Nature-forest-trees-fog.jpg"
   },
+  "essay-about-aqaba": {
+    "alt": {
+      "ar": "غروب الشمس فوق مياه خليج العقبة في جنوب الأردن",
+      "en": "Sunset over the waters of the Gulf of Aqaba in southern Jordan"
+    },
+    "title": "Aqaba City Sun-Set",
+    "creator": "Almodawe",
+    "creatorUrl": "",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Aqaba_City_Sun-Set.jpg"
+  },
   "essay-about-arabic-language": {
     "alt": {
       "ar": "لوحة من الخط العربي القديم مزخرفة بأبيات من الشعر العربي",
@@ -1043,6 +1055,18 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Vallee_fertile_du_Nil_a_Louxor.jpg"
   },
+  "longitude-and-latitude-lines": {
+    "alt": {
+      "ar": "مجسم الكرة الأرضية تظهر عليه خطوط الطول ودوائر العرض",
+      "en": "A world globe showing lines of longitude and latitude"
+    },
+    "title": "Globe with yellow background 1",
+    "creator": "Wendy Cope",
+    "creatorUrl": "",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Globe_with_yellow_background_1.jpg"
+  },
   "madrasati-platform": {
     "alt": {
       "ar": "طالبة تدرس على حاسوب محمول في الهواء الطلق",
@@ -1354,6 +1378,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Empty_classroom_views.jpg"
+  },
+  "school-radio-about-human-rights": {
+    "alt": {
+      "ar": "إليانور روزفلت تحمل ملصق الإعلان العالمي لحقوق الإنسان",
+      "en": "Eleanor Roosevelt holding a poster of the Universal Declaration of Human Rights"
+    },
+    "title": "Eleanor Roosevelt UDHR (cropped)",
+    "creator": "FDR Presidential Library &amp; Museum",
+    "creatorUrl": "",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR_(cropped).jpg"
   },
   "school-radio-about-my-school": {
     "alt": {
