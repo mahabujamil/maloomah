@@ -131,6 +131,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Woodland_path,_Rising_Sun_Country_Park_-_geograph.org.uk_-_5293747.jpg"
   },
+  "blood-types": {
+    "alt": {
+      "ar": "كيس دم متبرَّع به عليه ملصق بيانات الفصيلة",
+      "en": "A bag of donated blood with its labelled data sticker"
+    },
+    "title": "Донирај крв, биди хуман",
+    "creator": "Ivka20",
+    "creatorUrl": "",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BD%D0%B8%D1%80%D0%B0%D1%98_%D0%BA%D1%80%D0%B2,_%D0%B1%D0%B8%D0%B4%D0%B8_%D1%85%D1%83%D0%BC%D0%B0%D0%BD.jpg"
+  },
   "car-dashboard-warning-lights": {
     "alt": {
       "ar": "لوحة عدادات سيارة حديثة تضيء عليها مجموعة من الإشارات التحذيرية باللونين الأحمر والكهرماني",
@@ -430,6 +442,18 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Equipment_and_glassware.jpg"
+  },
+  "essay-about-sports": {
+    "alt": {
+      "ar": "مضمار جري أحمر بخطوط بيضاء وأرقام الحارات",
+      "en": "A red running track with white lane lines and numbered lanes"
+    },
+    "title": "RLZ Athletics stadium 05",
+    "creator": "Neukoln",
+    "creatorUrl": "",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RLZ_Athletics_stadium_05.JPG"
   },
   "essay-about-technology": {
     "alt": {
@@ -2134,6 +2158,18 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Handwritten_Arabic_Manuscript_of_Canon_Medicinae_-_BuAli_Sina_(Avicenna)_Mausoleum_-_Hamadan_-_Western_Iran_(7423558016).jpg"
+  },
+  "who-is-jabir-ibn-hayyan": {
+    "alt": {
+      "ar": "أنابيق زجاجية قديمة للتقطير معروضة في متحف",
+      "en": "Old glass alembics used for distillation, displayed in a museum"
+    },
+    "title": "Alembics owned by Joseph Black, National Museum of Scotland",
+    "creator": "Stephencdickson",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alembics_owned_by_Joseph_Black,_National_Museum_of_Scotland.jpg"
   },
   "why-do-birds-migrate": {
     "alt": {
