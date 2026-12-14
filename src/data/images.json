@@ -539,6 +539,18 @@
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Hourglass_1.jpg"
   },
+  "essay-about-trustworthiness": {
+    "alt": {
+      "ar": "مصافحة بين يدين، رمز للثقة والأمانة بين الناس",
+      "en": "Two hands in a handshake, a symbol of trust between people"
+    },
+    "title": "Hermandad - friendship",
+    "creator": "Rufino",
+    "creatorUrl": "",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg"
+  },
   "essay-about-volunteering": {
     "alt": {
       "ar": "متطوعون يزرعون أشجاراً صغيرة في حقل أخضر",
@@ -1859,6 +1871,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Solar_System_collage_background.png"
   },
+  "states-of-matter": {
+    "alt": {
+      "ar": "مكعب ثلج يذوب على سطح خشبي، مثال على تحول المادة من الحالة الصلبة إلى السائلة",
+      "en": "An ice cube melting on a wooden surface, showing a solid turning into a liquid"
+    },
+    "title": "Melt - Flickr - ksjantz",
+    "creator": "Kathy Jantz",
+    "creatorUrl": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Melt_-_Flickr_-_ksjantz.jpg"
+  },
   "strangest-animals-in-the-world": {
     "alt": {
       "ar": "سمندل الأكسولوتل الوردي في حوض مائي",
@@ -2050,6 +2074,18 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:The_Montr%C3%A9al_Clock_Tower_at_sunrise.jpg"
+  },
+  "what-is-desertification": {
+    "alt": {
+      "ar": "تربة جافة متشققة بسبب الجفاف، من مظاهر تدهور الأرض والتصحر",
+      "en": "Dry, cracked soil after drought, a sign of land degradation and desertification"
+    },
+    "title": "CSIRO ScienceImage 607 Effects of Drought on the Soil",
+    "creator": "Atmospheric Research, CSIRO",
+    "creatorUrl": "",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_607_Effects_of_Drought_on_the_Soil.jpg"
   },
   "what-is-emotional-intelligence": {
     "alt": {
