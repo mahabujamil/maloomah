@@ -1439,6 +1439,18 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:CdTe_PV_array_at_the_National_Wind_Technology_Center_(NWTC).jpg"
   },
+  "roman-civilization": {
+    "alt": {
+      "ar": "قوس هادريان عند مدخل مدينة جرش الرومانية الأثرية في الأردن",
+      "en": "Hadrian's Arch at the entrance to the Roman city of Jerash in Jordan"
+    },
+    "title": "Jerash Archaeological Sites (2026) 13",
+    "creator": "Mohammad hajeer",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jerash_Archaeological_Sites_(2026)_13.jpg"
+  },
   "sahlab-recipe": {
     "alt": {
       "ar": "كوب سحلب ساخن مرشوش بالقرفة",
@@ -1498,6 +1510,18 @@
     "license": "Public Domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Leaf_cutter_ants_arp.jpg"
+  },
+  "school-radio-about-discipline": {
+    "alt": {
+      "ar": "فصل دراسي مرتب بمقاعده وطاولاته قبل بدء الحصة",
+      "en": "A tidy classroom with its desks and chairs in order before the lesson starts"
+    },
+    "title": "Classroom 142604",
+    "creator": "Bart Everson",
+    "creatorUrl": "",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Classroom_142604.jpg"
   },
   "school-radio-about-exams": {
     "alt": {
@@ -2302,6 +2326,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Antique_telephone_04.jpg"
+  },
+  "who-is-al-biruni": {
+    "alt": {
+      "ar": "أسطرلاب إسلامي من النحاس، من آلات الفلك التي كتب عنها البيروني",
+      "en": "A brass Islamic astrolabe, one of the astronomical instruments al-Biruni wrote about"
+    },
+    "title": "Islamic Astrolabe (28417763470)",
+    "creator": "Gary Todd from Xinzheng, China",
+    "creatorUrl": "",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Islamic_Astrolabe_(28417763470).jpg"
   },
   "who-is-al-khwarizmi": {
     "alt": {
