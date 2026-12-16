@@ -23,6 +23,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Karnak,_Great_Hypostyle_Hall,_Columns_2.jpg"
   },
+  "animal-hibernation": {
+    "alt": {
+      "ar": "قنفذ أوروبي يتجول بين أوراق الشجر المتساقطة قرب جذع شجرة",
+      "en": "A European hedgehog among fallen leaves beside a tree trunk"
+    },
+    "title": "West European Hedgehog (Erinaceus europaeus)1",
+    "creator": "Hrald",
+    "creatorUrl": "",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:West_European_Hedgehog_(Erinaceus_europaeus)1.jpg"
+  },
   "animal-quiz-questions-and-answers": {
     "alt": {
       "ar": "زرافة وحمار وحشي صغير جنباً إلى جنب",
@@ -826,6 +838,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Kluft-photo-Carrizo-Plain-Nov-2007-Img_0327.jpg"
+  },
+  "how-do-volcanoes-form": {
+    "alt": {
+      "ar": "بركان تافورفور ينفث سحابة من الرماد والدخان فوق البحر عند الغروب",
+      "en": "Tavurvur volcano sending a plume of ash and smoke over the sea at sunset"
+    },
+    "title": "Tavurvur volcano edit",
+    "creator": "Taro Taylor edit by Richard Bartz",
+    "creatorUrl": "",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tavurvur_volcano_edit.jpg"
   },
   "how-does-rain-form": {
     "alt": {
@@ -2326,6 +2350,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Antique_telephone_04.jpg"
+  },
+  "who-invented-the-telescope": {
+    "alt": {
+      "ar": "تلسكوب نحاسي قديم معروض في متحف أدلر للفلك",
+      "en": "An antique brass telescope on display at the Adler Planetarium"
+    },
+    "title": "Brass Telescope at Adler",
+    "creator": "Yaoshiiscool",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brass_Telescope_at_Adler.jpg"
   },
   "who-is-al-biruni": {
     "alt": {

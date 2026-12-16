@@ -72,5 +72,8 @@
   ["secondary","الاسم الممنوع من الصرف لا يُنوَّن، ويُجرّ بالفتحة بدل الكسرة، مثل: «مررتُ بمدارسَ كثيرةٍ».","A diptote noun in Arabic (mamnu' min al-sarf) never takes nunation, and in the genitive it ends in -a instead of -i, as in «marartu bi-madarisa kathira» (I passed many schools)."],
   ["primary","في الحروف العربية 15 حرفاً منقوطاً، و13 حرفاً تُكتب بلا نقاط.","Of the 28 Arabic letters, 15 have dots and 13 are written without any dots."],
   ["middle","الحروف العربية قسمان: 14 حرفاً شمسياً لا تُنطق معها لام «ال» مثل «الشمس»، و14 حرفاً قمرياً تُنطق معها اللام مثل «القمر».","Arabic letters fall into two groups of 14: with 'sun letters' the l of al- is not pronounced, as in al-shams (the sun), and with 'moon letters' it is, as in al-qamar (the moon)."],
-  ["secondary","يجمع علماء الصرف حروف الزيادة العشرة في كلمة واحدة يسهل حفظها هي «سألتمونيها».","Arabic grammarians gather the ten 'letters of augmentation' used to build new word forms into one easy-to-remember word: «sa'altumuniha»."]
+  ["secondary","يجمع علماء الصرف حروف الزيادة العشرة في كلمة واحدة يسهل حفظها هي «سألتمونيها».","Arabic grammarians gather the ten 'letters of augmentation' used to build new word forms into one easy-to-remember word: «sa'altumuniha»."],
+  ["primary","الكلمة في اللغة العربية ثلاثة أنواع لا رابع لها: اسم وفعل وحرف.","Every Arabic word belongs to one of just three types: a noun (ism), a verb (fi'l) or a particle (harf)."],
+  ["middle","علامات الإعراب الأصلية أربع: الضمة للرفع، والفتحة للنصب، والكسرة للجر، والسكون للجزم.","Arabic grammar has four basic case endings: damma marks the nominative, fatha the accusative, kasra the genitive, and sukun the jussive."],
+  ["secondary","«تاج العروس من جواهر القاموس» لمرتضى الزبيدي، من القرن الثامن عشر، من أضخم معاجم العربية، وهو شرح موسّع لـ«القاموس المحيط».","Taj al-Arus by Murtada al-Zabidi, written in the 18th century, is one of the largest Arabic dictionaries; it is an expanded commentary on al-Qamus al-Muhit."]
 ]
