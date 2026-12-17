@@ -443,6 +443,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Tender_Loving_Care.jpg"
   },
+  "essay-about-new-year": {
+    "alt": {
+      "ar": "ألعاب نارية ذهبية في سماء الليل احتفالاً ببداية العام الجديد",
+      "en": "Golden fireworks lighting up the night sky to welcome the new year"
+    },
+    "title": "Bratislava New Year Fireworks",
+    "creator": "Ondrejk",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Bratislava_New_Year_Fireworks.jpg"
+  },
   "essay-about-petra": {
     "alt": {
       "ar": "واجهة الخزنة الوردية المنحوتة في الصخر في البتراء جنوب الأردن",
@@ -1643,6 +1655,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:3A_665.jpg"
   },
+  "school-radio-about-patience": {
+    "alt": {
+      "ar": "أشجار زيتون معمّرة في بستان، والزيتون يحتاج إلى سنوات من الصبر قبل أن يثمر",
+      "en": "Ancient olive trees in a grove; an olive tree takes years of patience before it bears fruit"
+    },
+    "title": "Ostuni olive grove SS379-3339",
+    "creator": "Isiwal",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ostuni_olive_grove_SS379-3339.jpg"
+  },
   "school-radio-about-people-with-disabilities": {
     "alt": {
       "ar": "يدان تقرآن كتاباً مكتوباً بطريقة برايل للمكفوفين",
@@ -2146,6 +2170,18 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Conversation_(5556628632).jpg"
+  },
+  "what-is-gravity": {
+    "alt": {
+      "ar": "تفاح أخضر معلّق على غصن شجرة، وسقوط التفاح مثال مشهور على الجاذبية الأرضية",
+      "en": "Green apples hanging on a tree branch, a classic example of Earth's gravity"
+    },
+    "title": "2017-07-28 (022) Apple tree near old Bichl, Haltgraben, Frankenfels, Austria",
+    "creator": "GT1976",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2017-07-28_(022)_Apple_tree_near_old_Bichl,_Haltgraben,_Frankenfels,_Austria.jpg"
   },
   "what-is-inflation": {
     "alt": {
