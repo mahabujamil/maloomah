@@ -1091,6 +1091,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:2301_Major_Respiratory_Organs.jpg"
   },
+  "human-urinary-system": {
+    "alt": {
+      "ar": "رسم توضيحي لتشريح الكلية وموقعها في جسم الإنسان مع الحالب",
+      "en": "Illustration of kidney anatomy and its position in the human body, with the ureter"
+    },
+    "title": "Blausen 0592 KidneyAnatomy 01",
+    "creator": "BruceBlaus. When using this image in external sources it can be cited as: Blausen.com staff (2014). \"Medical gallery of Blausen Medical 2014\". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436.",
+    "creatorUrl": "",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blausen_0592_KidneyAnatomy_01.png"
+  },
   "hybrid-vs-electric-car": {
     "alt": {
       "ar": "سيارة كهربائية موصولة بمحطة شحن",
@@ -1690,6 +1702,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Rammohun_Library_and_Free_Reading_Room_-_General_Section_Collection_(2).jpg"
+  },
+  "school-radio-about-saving-electricity": {
+    "alt": {
+      "ar": "أبراج نقل الكهرباء وخطوطها عند غروب الشمس",
+      "en": "Electricity transmission towers and power lines at sunset"
+    },
+    "title": "Transmission Lines at Sunset",
+    "creator": "Kkiefuik This photo was taken with Canon EOS 90D",
+    "creatorUrl": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Transmission_Lines_at_Sunset.jpg"
   },
   "school-radio-about-science": {
     "alt": {
@@ -2410,6 +2434,18 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Islamic_Astrolabe_(28417763470).jpg"
+  },
+  "who-is-al-idrisi": {
+    "alt": {
+      "ar": "خريطة الإدريسي للعالم كما أعاد جمعها كونراد ميلر، والجنوب في أعلاها",
+      "en": "Al-Idrisi's world map as reassembled by Konrad Miller, with south at the top"
+    },
+    "title": "Charta Rogeriana - Weltkarte des Idrisi vom Jahr 1154 n. Ch. - LCCN 2007626789",
+    "creator": "Al Idrisi transcription: Konrad Miller (1844–1933)",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Charta_Rogeriana_-_Weltkarte_des_Idrisi_vom_Jahr_1154_n._Ch._-_LCCN_2007626789.tif"
   },
   "who-is-al-khwarizmi": {
     "alt": {
