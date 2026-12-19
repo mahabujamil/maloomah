@@ -299,6 +299,18 @@
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Nature-forest-trees-fog.jpg"
   },
+  "essay-about-ambition": {
+    "alt": {
+      "ar": "شروق الشمس فوق قمة جبل خضراء تطل على وادٍ واسع، رمز للطموح وبلوغ الهدف",
+      "en": "Sunrise over a green mountain slope above a wide valley, a picture of ambition and reaching a goal"
+    },
+    "title": "Lacke Mountain - Flickr - JohnONolan",
+    "creator": "John O'Nolan",
+    "creatorUrl": "",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lacke_Mountain_-_Flickr_-_JohnONolan.jpg"
+  },
   "essay-about-aqaba": {
     "alt": {
       "ar": "غروب الشمس فوق مياه خليج العقبة في جنوب الأردن",
@@ -1451,6 +1463,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Byblos_ancient_ruins,_old_Phoenician_city_of_Byblos,_Lebanon.jpg"
   },
+  "planet-jupiter-facts": {
+    "alt": {
+      "ar": "كوكب المشتري كما صوّرته المركبة جونو وتظهر فيه البقعة الحمراء العظيمة وأحزمة السحب",
+      "en": "Jupiter photographed by NASA's Juno spacecraft, showing the Great Red Spot and its cloud bands"
+    },
+    "title": "Jupiter - Jet N2 and Io Shadow - Nasa’s Juno PJ 22 (51387227586)",
+    "creator": "Andrea Luck",
+    "creatorUrl": "",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jupiter_-_Jet_N2_and_Io_Shadow_-_Nasa%E2%80%99s_Juno_PJ_22_(51387227586).png"
+  },
   "planet-mars-facts": {
     "alt": {
       "ar": "صور لكوكب المريخ الأحمر التقطها تلسكوب هابل الفضائي تظهر قلنسوته القطبية",
@@ -1498,6 +1522,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Jerash_Archaeological_Sites_(2026)_13.jpg"
+  },
+  "rosetta-stone": {
+    "alt": {
+      "ar": "أسوار حجرية أثرية في مدينة رشيد المصرية التي عُثر قربها على حجر رشيد",
+      "en": "Historic stone walls in the Egyptian city of Rashid (Rosetta), near where the Rosetta Stone was found"
+    },
+    "title": "المعالم الاثرية من رحلة رشيد 5",
+    "creator": "Hossametsh20",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%84%D9%85_%D8%A7%D9%84%D8%A7%D8%AB%D8%B1%D9%8A%D8%A9_%D9%85%D9%86_%D8%B1%D8%AD%D9%84%D8%A9_%D8%B1%D8%B4%D9%8A%D8%AF_5.jpg"
   },
   "sahlab-recipe": {
     "alt": {

@@ -3,7 +3,7 @@ title: "Climate Change: Causes, Effects and What It Means for Jordan and the Ara
 description: "What is climate change? A clear guide to its causes, the greenhouse effect and its impacts, why Jordan and the Arab region are among the most affected, and what can be done."
 category: environment
 date: 2026-10-23
-updated: 2026-11-19
+updated: 2026-12-19
 tags: ["climate change", "environment", "global warming", "Jordan"]
 keywords: ["climate change", "climate change in Jordan", "causes of climate change", "greenhouse effect", "effects of climate change"]
 ---
@@ -69,6 +69,14 @@ Jordan is one of the most water-scarce countries in the world, and that is exact
 
 In response, Jordan's 2021 climate plan update raised its emissions-reduction target to **31% by 2030** (part of it conditional on international support). The country has expanded solar and wind power significantly and is working on the National Water Carrier project, which will desalinate Red Sea water in Aqaba and pump it to Amman and other governorates.
 
+## Mitigation and adaptation: two ways to respond
+
+Scientists split the solutions into two kinds, and both terms turn up often in textbooks and exams. Mitigation means tackling the cause: putting fewer greenhouse gases into the air. Generating electricity from sun and wind instead of fuel, better public transport, planting trees and wasting less energy at home and in factories are all mitigation.
+
+Adaptation means preparing for the effects that are already arriving, because some warming can no longer be avoided. In a water-poor country like Jordan that looks like desalinating seawater, harvesting rainwater in cisterns and ponds, drip irrigation instead of flooding fields, growing crops that cope with heat and drought, and designing buildings that stay cooler in summer.
+
+The two work together rather than as alternatives. Mitigation stops the problem growing; adaptation protects people from what has already changed. Adaptation alone would never be enough, since the effects would keep getting worse until no amount of preparation could keep up.
+
 ## What is the world doing?
 
 Greenhouse gases ignore borders, so no country can solve this alone. In 2015 countries signed the **Paris Agreement**, committing to cut emissions to keep warming well below 2 °C while pursuing efforts to limit it to 1.5 °C above pre-industrial levels.
@@ -80,6 +88,10 @@ Arab countries have hosted the UN climate summits several times: Qatar in Doha i
 ### Are global warming and climate change the same thing?
 
 They're linked but not identical. Global warming is the rise in Earth's temperature caused by greenhouse gases. Climate change is the bigger picture: the warming plus everything it sets off, from changing rainfall and wind to extreme events.
+
+### If the planet is warming, why do we still get bitterly cold winters?
+
+A cold snap lasting a week or a month is weather; warming is a shift in the average climate over many years. Cold days still happen, but scientists observe that across most of the world they are becoming less frequent, while very hot days are becoming more common.
 
 ### Is it too late to stop climate change?
 
