@@ -3,7 +3,7 @@ title: "How Long Does Sunlight Take to Reach Earth?"
 description: "Sunlight reaches Earth in about 8 minutes and 20 seconds. See how scientists calculate it, why it changes during the year, and why we always see the past."
 category: space
 date: 2026-10-23
-updated: 2026-11-19
+updated: 2026-12-20
 tags: ["the Sun", "speed of light", "solar system", "astronomy"]
 keywords: ["how long does it take light from the sun to reach earth", "how long does sunlight take to reach earth", "how long does it take light from the sun to reach mars", "how long does it take light from the sun to reach neptune", "how long does it take light from the sun to reach pluto", "speed of light"]
 ---
@@ -54,7 +54,7 @@ If Earth's orbit were a perfect circle, the answer would be the same every day. 
 
 So the real figure swings between roughly 8 min 11 s in January and 8 min 27 s in July.
 
-> **Did you know?** Earth is closest to the Sun in January, in the middle of the northern hemisphere's winter. Seasons are caused by the tilt of Earth's axis, not by our distance from the Sun.
+> **Did you know?** Earth is closest to the Sun in January, in the middle of the northern hemisphere's winter. Seasons are caused by the tilt of Earth's axis, not by our distance from the Sun. In 2027 Earth reaches perihelion on 3 January, so sunlight arrives about 16 seconds faster that day than it does in early July.
 
 ## Everything in the sky is an old picture
 
@@ -68,7 +68,7 @@ Students love this one, and the answer tends to surprise them: for about 8 minut
 
 ## Light spends far longer inside the Sun
 
-Those eight minutes are only the final stretch. Energy is produced in the Sun's core by nuclear fusion, and getting out to the surface is painfully slow, because it is absorbed and re-emitted countless times in the dense inner layers. Picture someone trying to leave a packed hall where every person they bump into sends them off in a new direction. Studies estimate this trip from the core takes tens of thousands of years, possibly more.
+Those eight minutes are only the final stretch. Energy is produced in the Sun's core by nuclear fusion, and getting out to the surface is painfully slow, because it is absorbed and re-emitted countless times in the dense inner layers. Picture someone trying to leave a packed hall where every person they bump into sends them off in a new direction. In a straight line, light would cross from the core to the surface in about two seconds. Along this zigzag route, scientific estimates range from tens of thousands of years to about 170,000 years, depending on the model of the Sun's interior.
 
 Put another way, the light warming your face today started out in the heart of the Sun before any city had been built on Earth.
 
@@ -89,3 +89,7 @@ Light in a vacuum travels at exactly **299,792,458 metres per second**, about 30
 ### How does the speed of light compare with the speed of sound?
 
 Sound moves through air at about 343 metres per second (at 20 °C), which makes light roughly 874,000 times faster. That's why you see a lightning flash before you hear the thunder, and the longer the gap, the further away the storm. For more facts, visit the [space "Did you know?" page](/en/did-you-know/space/).
+
+### Can anything travel faster than light?
+
+According to the special theory of relativity, published by [Albert Einstein](/en/articles/who-is-albert-einstein/) in 1905, nothing with mass can even reach the speed of light in a vacuum, let alone beat it. The closer an object gets, the more energy it needs to go faster, and the energy required grows without limit. That makes light speed the universe's top speed limit, and it's why no spacecraft could ever beat sunlight's eight-minute trip to Earth.

@@ -575,6 +575,18 @@
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Hourglass_1.jpg"
   },
+  "essay-about-trees": {
+    "alt": {
+      "ar": "شجرة زيتون معمّرة ذات جذع ضخم وأغصان خضراء كثيفة تحت سماء زرقاء",
+      "en": "An ancient olive tree with a massive trunk and thick green branches under a blue sky"
+    },
+    "title": "Lun olive tree 1600 years",
+    "creator": "Palauenc05",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lun_olive_tree_1600_years.jpg"
+  },
   "essay-about-trustworthiness": {
     "alt": {
       "ar": "مصافحة بين يدين، رمز للثقة والأمانة بين الناس",
@@ -2171,6 +2183,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Sophia_humanoid_robot_-_Word_Investment_Forum_2018_(44775983214).jpg"
   },
+  "what-is-biodiversity": {
+    "alt": {
+      "ar": "شعاب مرجانية ومراوح بحرية صفراء تسبح حولها أسماك ملونة، مثال على التنوع البيولوجي في البحار",
+      "en": "A coral reef with yellow sea fans and colourful fish, an example of marine biodiversity"
+    },
+    "title": "Sea fans coral reef Pagan 2022",
+    "creator": "NOAA Fisheries/Andrew Gray",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png"
+  },
   "what-is-chatgpt": {
     "alt": {
       "ar": "هاتف ذكي يعرض محادثة شات جي بي تي فوق لوحة مفاتيح",
@@ -2506,6 +2530,18 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Persian_Scholar_pavilion_in_Viena_UN_(Rhazes%26Khayyam).jpg"
+  },
+  "who-is-albert-einstein": {
+    "alt": {
+      "ar": "صورة قديمة بالأبيض والأسود للعالم ألبرت أينشتاين واقفاً ببدلة رسمية أمام نباتات",
+      "en": "Old black-and-white photo of Albert Einstein standing in a suit in front of plants"
+    },
+    "title": "Albert Einstein in Argentina - AR-AGN-AGN01-AGAS-Ddf-rg-1626-90856",
+    "creator": "Archivo General de la Nación",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_in_Argentina_-_AR-AGN-AGN01-AGAS-Ddf-rg-1626-90856.jpg"
   },
   "who-is-ibn-al-nafis": {
     "alt": {
