@@ -251,6 +251,18 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:D.C._Booth_Historic_NFH_father_son_15_November_2021.png"
   },
+  "difference-between-solar-and-lunar-eclipse": {
+    "alt": {
+      "ar": "كسوف كلي للشمس يحجب فيه القمر قرص الشمس وتظهر الهالة الشمسية حوله",
+      "en": "Total solar eclipse with the Moon covering the Sun and the corona glowing around it"
+    },
+    "title": "Eclipse-totale-2026-couronne-Luc-Viatour",
+    "creator": "Lviatour",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eclipse-totale-2026-couronne-Luc-Viatour.jpg"
+  },
   "difference-between-virus-worm-trojan": {
     "alt": {
       "ar": "حاسوب محمول تظهر على شاشته آثار برنامج خبيث",
@@ -970,6 +982,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Solar_System_collage_background.png"
+  },
+  "how-many-teeth-in-the-human-body": {
+    "alt": {
+      "ar": "صورة للفك العلوي تظهر فيها الأسنان الدائمة كاملة من القواطع إلى الأضراس",
+      "en": "Upper jaw showing a full set of permanent teeth, from incisors to molars"
+    },
+    "title": "Upper teeth full set",
+    "creator": "Roquex",
+    "creatorUrl": "",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Upper_teeth_full_set.jpg"
   },
   "how-much-sleep-do-you-need": {
     "alt": {
@@ -1750,6 +1774,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Rammohun_Library_and_Free_Reading_Room_-_General_Section_Collection_(2).jpg"
+  },
+  "school-radio-about-respect": {
+    "alt": {
+      "ar": "صف دراسي هادئ بمقاعده الخشبية وسبورته، رمز للنظام والاحترام في المدرسة",
+      "en": "A quiet classroom with wooden desks and a blackboard, a picture of order and respect at school"
+    },
+    "title": "Grande salle ENC n1",
+    "creator": "Marie-Lan Nguyen",
+    "creatorUrl": "",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Grande_salle_ENC_n1.jpg"
   },
   "school-radio-about-saving-electricity": {
     "alt": {

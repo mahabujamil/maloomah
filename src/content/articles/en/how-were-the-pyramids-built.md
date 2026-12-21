@@ -3,7 +3,7 @@ title: "How Were the Pyramids Built? What We Know About the Great Pyramid"
 description: "How were the pyramids built about 4,500 years ago? Facts about the stones, the workers and transport on the Nile, plus the main theories archaeologists discuss."
 category: history
 date: 2026-10-23
-updated: 2026-11-19
+updated: 2026-12-21
 tags: ["ancient Egypt", "pyramids", "civilizations", "archaeology"]
 keywords: ["how were the pyramids built", "who built the pyramids", "how were the pyramids of giza built", "three pyramids of giza", "did slaves build the pyramids"]
 ---
@@ -61,6 +61,15 @@ Getting stone to the plateau was one problem. Lifting it dozens of metres into t
 Each has weak points, which is why none has won outright. A find in 2018 added a useful clue, though. At the ancient Hatnub quarry, archaeologists found a steep ramp flanked by staircases and post holes for wooden posts, dating roughly to Khufu's time. It suggests the Egyptians had clever hauling systems for pulling blocks up steep slopes, not only up long, gentle ones.
 
 The most likely answer is that the builders used more than one method, depending on the stage of construction. What works for the wide lower layers doesn't necessarily work near the narrow top.
+
+## Recent discoveries: what has changed lately?
+
+The pyramids aren't a closed case. Researchers are still studying them with tools earlier archaeologists could only dream of, and two lines of work stand out.
+
+- The Ahramat branch of the Nile. In 2024 a team published a study in the journal Communications Earth & Environment, based on satellite radar images and deep soil cores. It concluded that an old branch of the Nile, now dried up and buried under sand, once ran along the edge of the Western Desert plateau. The researchers called it the Ahramat ("pyramids") branch, because so many of Egypt's pyramids line up along it, and they argue it served as a waterway for moving workers and stone. That would help explain why the pyramids were built in this particular strip of land.
+- Hidden spaces inside the Great Pyramid. The ScanPyramids project uses muons, tiny particles from space that pass through stone a bit like X-rays pass through the body. In 2017 it reported a large void above the Grand Gallery at least 30 metres long, and in 2023 a corridor about 9 metres long behind the north face, which was then filmed with a thin camera pushed through a joint between the stones. Nobody yet knows what either space was for.
+
+None of this overturns what we know about how the pyramids were built. It does show that science moves step by step, and that the Great Pyramid still holds secrets.
 
 ## Astonishing precision
 
