@@ -3,7 +3,7 @@ title: "What Is a Thunderstorm? How It Forms and How to Stay Safe"
 description: "What is a thunderstorm, how does it form, what are its three stages, why do we see lightning before we hear thunder, and how do you stay safe indoors and out?"
 category: science
 date: 2026-10-25
-updated: 2026-11-19
+updated: 2026-12-22
 tags: ["thunderstorm", "lightning", "weather", "safety"]
 keywords: ["what is a thunderstorm", "thunderstorm", "how do thunderstorms form", "thunderstorm safety", "lightning and thunder"]
 ---
@@ -73,6 +73,14 @@ People often mix these up, but the differences are easy to keep straight. An ord
 
 Curious why the sky turns such a clear blue after a storm? Read [Why is the sky blue?](/en/articles/why-is-the-sky-blue/) For how extreme weather links to a warming planet, see [What is climate change?](/en/articles/climate-change/)
 
+## Where are thunderstorms most common?
+
+Thunderstorms are not spread evenly around the planet. They are most frequent in the hot, humid tropics, where all three ingredients are on hand for much of the year, and they are rare over cold oceans and near the poles.
+
+When NASA-backed researchers went through 16 years of lightning data from a satellite sensor, the place that came out on top was **Lake Maracaibo** in Venezuela, with roughly 233 lightning flashes per square kilometre every year. The reason is local: at night, cool breezes slide down from the surrounding mountains and meet over the warm, moist lake, pushing air upward, so storms build on most nights of the year. Second place went to the Congo Basin in central Africa, and Africa had more spots than any other continent on the list of the world's lightning hotspots.
+
+Across most of the Arab world thunderstorms are far less frequent. They tend to arrive with autumn and winter [low-pressure systems](/en/articles/what-is-a-low-pressure-system/), and although they can be short, they are sometimes fierce enough to send flash floods racing down dry valleys. That is why weather services warn people never to drive or walk across a flowing wadi, even when the water looks shallow.
+
 ## Questions students ask about thunderstorms
 
 ### How long does a thunderstorm last?
@@ -86,3 +94,7 @@ A hard-topped metal car is much safer than standing outside, because the metal b
 ### Can lightning strike the same place twice?
 
 Yes. The saying that it never does is a myth. Tall buildings and towers are struck many times every year.
+
+### Does a mobile phone attract lightning?
+
+No. The US National Weather Service lists this as a myth: height, a pointed shape and being isolated decide where lightning strikes, not the metal you carry. The real indoor danger is a corded landline phone, or any device that is plugged in to charge during the storm, because it connects you to the building's wiring.
