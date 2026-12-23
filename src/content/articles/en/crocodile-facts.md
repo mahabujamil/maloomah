@@ -3,7 +3,7 @@ title: "Crocodile Facts: Size, Diet, Bite Force and Eggs"
 description: "Crocodile facts made simple: the biggest species, bite force, do crocodiles lay eggs, crocodile vs alligator, and surprising facts about the Nile crocodile."
 category: animals
 date: 2026-10-30
-updated: 2026-11-19
+updated: 2026-12-23
 tags: ["crocodile", "Nile crocodile", "reptiles", "animals", "wildlife"]
 keywords: ["crocodile facts", "nile crocodile facts", "do crocodiles lay eggs", "crocodile vs alligator", "largest crocodile in the world"]
 ---
@@ -12,7 +12,7 @@ A crocodile lying still on a riverbank can pass for a floating log, and that sti
 
 ## Crocodile facts: what kind of animal is it?
 
-A crocodile is a **reptile** in the order Crocodilia. The order also holds alligators, caimans and the gharial. Counts vary a little with how scientists classify them, but there are about 25 living crocodilian species, and roughly half are true crocodiles.
+A crocodile is a **reptile** in the order Crocodilia. The order also holds alligators, caimans and the gharial. Counts vary a little, because DNA studies keep splitting some species in two, but there are about 25 to 27 living crocodilian species, and roughly half are true crocodiles.
 
 You'll find crocodiles in the warm parts of Africa, Asia, the Americas and Australia, in rivers, lakes and swamps, and a few species handle salt water well. Their bodies are built for a life half in water and half out. The skin is thick and stiffened by small bony plates under the scales, so it works almost like armour. The eyes and nostrils sit on top of the head, which lets a crocodile watch and breathe while nearly all of it stays hidden, rather like a snorkeller with only the tube above the surface. A heavy tail pushes it through the water the way an oar pushes a boat.
 
@@ -71,6 +71,12 @@ Some crocodile habits sound strange until you know the reason. A crocodile can't
 
 It's a skilled diver as well. Most dives last a few minutes, but a crocodile resting quietly can stay under far longer. Its teeth keep getting replaced: when one falls out, a new one grows in its place, and this happens many times over its life, whereas we get just one replacement set. And for all its power, a crocodile is quicker in water than on land, though some species can manage a short dash on the ground.
 
+## Are crocodiles endangered?
+
+It depends on the species. Saltwater and Nile crocodiles are still widespread and are not considered threatened worldwide. Others are in real trouble: the IUCN lists the Orinoco crocodile of South America and the gharial of India and Nepal as **critically endangered**, the last category before extinction in the wild.
+
+The causes are familiar from many animal stories. Heavy hunting for skins in the twentieth century came first, followed by the loss of rivers and wetlands, dams, water pollution and animals drowning in fishing nets. Protection does work, though. The American alligator was in serious decline in the mid-twentieth century, and its numbers recovered once hunting was banned and its habitat was protected.
+
 For more amazing animal facts, read [the strangest animals in the world](/en/articles/strangest-animals-in-the-world/) and [the fastest animal in the world](/en/articles/fastest-animal-in-the-world/).
 
 ## Questions students ask about crocodiles
@@ -78,6 +84,10 @@ For more amazing animal facts, read [the strangest animals in the world](/en/art
 ### Are there still crocodiles in the Nile in Egypt?
 
 Far fewer than there used to be. Today Egypt's crocodiles live mainly in Lake Nasser, south of the Aswan High Dam, while the species is still common in rivers across sub-Saharan Africa.
+
+### Do crocodiles really cry? Where does "crocodile tears" come from?
+
+People say "crocodile tears" for fake sadness, because old stories claimed that crocodiles wept while eating their prey. Science found a grain of truth in the legend. In a study published in 2007, researchers in Florida watched alligators and caimans, close relatives of crocodiles, feeding on land, and most of them shed tears as they ate. The tears have nothing to do with feelings. The researchers think they come from air being pushed through the sinuses while the animals hiss and huff, or simply help keep the eyes moist.
 
 ### Are crocodiles dangerous to people?
 

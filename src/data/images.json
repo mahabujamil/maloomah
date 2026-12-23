@@ -23,6 +23,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Karnak,_Great_Hypostyle_Hall,_Columns_2.jpg"
   },
+  "animal-adaptations": {
+    "alt": {
+      "ar": "جمل يقف بين الكثبان الرملية في الصحراء، من أشهر أمثلة تكيف الحيوانات مع البيئة",
+      "en": "A camel standing among sand dunes, a classic example of animal adaptation to the desert"
+    },
+    "title": "Camel in the Nushki Desert",
+    "creator": "Sherbaz jamaldini",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Camel_in_the_Nushki_Desert.jpg"
+  },
   "animal-hibernation": {
     "alt": {
       "ar": "قنفذ أوروبي يتجول بين أوراق الشجر المتساقطة قرب جذع شجرة",
@@ -370,6 +382,18 @@
     "license": "Public Domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Volunteers_Planting_Trees_on_the_Ankeny_National_Wildlife_Refuge_-_DPLA_-_34d3d852428a6bd0c316855d00d1d8ea.jpg"
+  },
+  "essay-about-family": {
+    "alt": {
+      "ar": "أم وطفلها يجلسان على شاطئ البحر عند الغروب ويتأملان سفينة بعيدة، صورة تعبّر عن دفء الأسرة",
+      "en": "A mother and her child sitting on the beach at sunset, watching a distant ship together, a picture of family warmth"
+    },
+    "title": "Son-Together-Mother-Pointing-Sea-Ship-Hands-1613726",
+    "creator": "Mojpe from Pixabay",
+    "creatorUrl": "",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Son-Together-Mother-Pointing-Sea-Ship-Hands-1613726.jpg"
   },
   "essay-about-father": {
     "alt": {
@@ -2530,6 +2554,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Museum_of_typography.jpg"
+  },
+  "who-invented-the-radio": {
+    "alt": {
+      "ar": "غولييلمو ماركوني شاباً بجانب جهاز التلغراف اللاسلكي الذي صنعه، وهو أشهر من يُنسب إليه اختراع الراديو",
+      "en": "A young Guglielmo Marconi beside his wireless telegraphy apparatus, the man most often credited with inventing the radio"
+    },
+    "title": "Marconi and his wireless apparatus 1897",
+    "creator": "Unknown authorUnknown author",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Marconi_and_his_wireless_apparatus_1897.jpg"
   },
   "who-invented-the-telephone": {
     "alt": {
