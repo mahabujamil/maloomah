@@ -3,7 +3,7 @@ title: "Fastest Animal in the World: On Land, in Water and in the Air"
 description: "What is the fastest animal in the world? Meet the fastest land animal, the fastest bird and the fastest fish, with cheetah and falcon speeds compared to humans."
 category: animals
 date: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-25
 tags: ["fastest animal", "cheetah", "peregrine falcon", "animals", "wildlife"]
 keywords: ["fastest animal in the world", "fastest land animal", "fastest animal in the ocean", "fastest bird", "how fast is a cheetah"]
 ---
@@ -26,7 +26,11 @@ There's an important detail, though. That record is diving speed, and gravity is
 
 ## The fastest animal in the ocean
 
-The sailfish and the marlin are the names you'll usually see, often credited with speeds of around 100 km/h. The problem is measurement: timing a fish sprinting through open water is genuinely difficult, and recent studies suggest their real top speeds may be lower than those popular figures. So the honest answer is that these two are the usual candidates, and scientists haven't settled the question.
+The sailfish and the marlin are the names you'll usually see, often credited with speeds of around 100 km/h. The problem is measurement. You can't ask a fish to swim down a straight track past a stopwatch, and many of the old figures came from indirect methods, such as how fast fishing line was pulled off a reel when a fish took the hook.
+
+In 2016 a team of researchers estimated the sailfish's top speed from how quickly its muscles can contract. They arrived at roughly 8 metres per second, which is about 30 km/h, and argued that the fish probably can't go beyond 10 to 15 metres per second at all, because at those speeds the water starts forming tiny bubbles around the fins that would damage them. A separate field study filmed sailfish hunting and found their bursts topped out at about 7 metres per second.
+
+So the honest answer is that the sailfish and the marlin are the usual candidates, the popular "100 km/h" is probably an exaggeration, and scientists haven't settled their true speeds.
 
 ## Table: approximate top speeds
 
@@ -36,7 +40,7 @@ Treat these as rough figures. Speeds vary between individual animals and between
 | --- | --- | --- |
 | Peregrine falcon (diving) | Air | Over 320 km/h |
 | Cheetah | Land | 100–110 km/h |
-| Sailfish | Sea | Often quoted near 100 km/h (debated) |
+| Sailfish | Sea | Often quoted near 100 km/h; a 2016 study estimates about 30 km/h |
 | Pronghorn | Land | About 88 km/h |
 | Ostrich | Land | About 70 km/h |
 | Racehorse | Land | About 70 km/h |
@@ -50,7 +54,7 @@ The fastest human on record is Jamaican sprinter Usain Bolt, who ran 100 metres 
 
 Where we shine is endurance. We sweat, and as sweat evaporates it cools the skin, so we can keep running for hours without overheating. That makes humans some of the best long-distance runners in the animal kingdom, even though we're far from the fastest.
 
-If you like animal oddities, have a look at the [strangest animals in the world](/en/articles/strangest-animals-in-the-world/) too.
+If you like animal oddities, have a look at the [strangest animals in the world](/en/articles/strangest-animals-in-the-world/) too, or browse quick facts on [Did you know: animals](/en/did-you-know/animals/).
 
 ## Questions students ask about animal speed
 

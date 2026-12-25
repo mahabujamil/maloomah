@@ -599,6 +599,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Facial_login_as_password_using_laptop_camera.jpg"
   },
+  "essay-about-the-environment": {
+    "alt": {
+      "ar": "نهر هادئ تحيط به ضفاف خضراء وأشجار كثيفة",
+      "en": "A calm river flowing between green banks and dense trees"
+    },
+    "title": "Nan river Uttaradit province",
+    "creator": "Takeaway",
+    "creatorUrl": "",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nan_river_Uttaradit_province.jpg"
+  },
   "essay-about-the-teacher": {
     "alt": {
       "ar": "فصل دراسي فارغ فيه سبورة خضراء ومقاعد مرتبة تنتظر الطلاب والمعلم",
@@ -947,6 +959,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Clouds_Rainfall.jpg"
   },
+  "how-does-sound-travel": {
+    "alt": {
+      "ar": "شوكة رنانة معدنية موضوعة على أوراق نوتة موسيقية",
+      "en": "A metal tuning fork resting on sheets of printed music"
+    },
+    "title": "A tuning fork placed on sheet music 3",
+    "creator": "Lukasz Kobus, European Commission",
+    "creatorUrl": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_tuning_fork_placed_on_sheet_music_3.jpg"
+  },
   "how-long-does-it-take-to-form-a-habit": {
     "alt": {
       "ar": "شخص يركض على الشاطئ عند شروق الشمس",
@@ -1270,6 +1294,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Blow_of_a_blue_whale_in_the_Arctic_sea.jpg"
+  },
+  "largest-country-in-the-world": {
+    "alt": {
+      "ar": "منحدرات صخرية على شاطئ بحيرة بايكال في روسيا عند الغروب",
+      "en": "Rocky cliffs on the shore of Lake Baikal in Russia at sunset"
+    },
+    "title": "Olkhon Island, Capes, cliffs at sunset, Lake Baikal, Russia",
+    "creator": "Vyacheslav Argenberg",
+    "creatorUrl": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Olkhon_Island,_Capes,_cliffs_at_sunset,_Lake_Baikal,_Russia.jpg"
   },
   "largest-desert-in-the-world": {
     "alt": {
@@ -2231,6 +2267,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg"
   },
+  "what-is-a-comet": {
+    "alt": {
+      "ar": "المذنب هيل-بوب بذيله اللامع في سماء الليل فوق أشجار الغابة عام 1997",
+      "en": "Comet Hale-Bopp and its bright tail in the night sky above forest trees in 1997"
+    },
+    "title": "Comet Hale-Bopp-01",
+    "creator": "Tequask",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp-01.jpg"
+  },
   "what-is-a-food-chain": {
     "alt": {
       "ar": "طائر بلشون رمادي يصطاد سمكة من الماء، مثال على حلقة في سلسلة غذائية مائية",
@@ -2602,6 +2650,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Brass_Telescope_at_Adler.jpg"
+  },
+  "who-invented-the-television": {
+    "alt": {
+      "ar": "جهاز التلفاز التجريبي الأصلي الذي صنعه جون لوجي بيرد بأقراصه الدوّارة",
+      "en": "John Logie Baird's original experimental television apparatus with its spinning discs"
+    },
+    "title": "John Logie Baird's original experimental television apparatus and Stooky Bill",
+    "creator": "Geni",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Logie_Baird%27s_original_experimental_television_apparatus_and_Stooky_Bill.JPG"
   },
   "who-is-al-biruni": {
     "alt": {
