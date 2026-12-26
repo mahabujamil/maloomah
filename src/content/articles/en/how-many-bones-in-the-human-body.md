@@ -3,7 +3,7 @@ title: "How Many Bones Are in the Human Body? Adults vs Babies"
 description: "How many bones does an adult have, and why do babies have more? Bone counts for the skull, spine, ribs, hands and feet, plus the largest and smallest bones."
 category: body
 date: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-26
 tags: ["human bones", "skeleton", "human body", "anatomy", "for students"]
 keywords: ["how many bones in the human body", "how many bones does a baby have", "how many bones in the skull", "how many bones in the spine", "largest bone in the body"]
 ---
@@ -47,7 +47,7 @@ The biggest and longest bone is the **femur**, or thigh bone. It is also one of 
 
 At the other extreme sits the stapes, or stirrup, the smallest bone in the body. It is one of the three tiny bones of the middle ear and measures only about 3 mm, yet it has a real job: it helps pass sound on to the inner ear.
 
-> **Did you know?** A giraffe's neck has only 7 vertebrae, the same number as a human neck! The difference is that each giraffe vertebra is far longer.
+> **Did you know?** About 99% of the calcium in your body is stored in your bones and teeth. The tiny rest, under 1%, circulates in the blood and muscles, where it's needed for every muscle contraction and heartbeat. When blood calcium runs low, the body borrows from the bones.
 
 ## Bone is living tissue
 
@@ -55,4 +55,18 @@ The skeleton in a school science lab makes bones look dead and dry, but inside y
 
 Because bone is rebuilt all your life, the way you live affects it. The general advice is a calcium-rich diet, sensible time in the sun for vitamin D, and regular physical activity, especially walking and strength exercises.
 
-For more about how your body works, read [What is the largest organ in the human body?](/en/articles/largest-organ-in-the-human-body/)
+## Questions students ask about the skeleton
+
+### How many bones are in one hand?
+
+Each hand has 27: 8 small carpal bones in the wrist, 5 metacarpals in the palm and 14 phalanges in the fingers. Every finger has three phalanges except the thumb, which has two.
+
+### How many ribs do humans have?
+
+Usually 24, in 12 pairs. The top 7 pairs attach straight to the sternum and are called true ribs. The next 3 pairs connect to it through cartilage and are called false ribs. The bottom 2 pairs don't reach the sternum at all and are known as floating ribs. Men and women have the same number.
+
+### Are children's bones weaker than adults'?
+
+They're more flexible, because they contain more cartilage, so they sometimes bend or crack partly instead of snapping clean through. Long bones grow in length at growth plates near their ends, and these usually close somewhere between the mid and late teens, which is when a person stops getting taller.
+
+For more about how your body works, read [What is the largest organ in the human body?](/en/articles/largest-organ-in-the-human-body/), and browse short facts on the [Did You Know: human body page](/en/did-you-know/body/).
