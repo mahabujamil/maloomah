@@ -3,7 +3,7 @@ title: "The Origin of Coffee: Where It Came From and How It Spread"
 description: "Where does coffee come from? Its journey from Ethiopia to Yemen's port of Mocha, then Istanbul, Europe and the world, plus Arabic and Turkish coffee."
 category: culture
 date: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-27
 tags: ["origin of coffee", "history of coffee", "Arabic coffee", "Turkish coffee", "culture"]
 keywords: ["origin of coffee", "where does coffee come from", "history of coffee", "where was coffee first discovered", "why is it called mocha"]
 ---
@@ -52,5 +52,15 @@ Is Turkish coffee really Turkish, then? The brewing style and the coffeehouse cu
 ## Arabica vs Robusta
 
 Most of the world's coffee comes from two species. Arabica is the most widely produced; it grows at higher altitudes and has a smoother, more varied flavour. Robusta copes better with heat and pests, so it can be farmed where Arabica struggles, but it tastes stronger and more bitter and contains more caffeine.
+
+## Questions students ask about coffee's history
+
+### Why is the plant called *Coffea arabica* if it comes from Ethiopia?
+
+Europeans first met coffee through Yemen and the ports of the Arabian Peninsula, so they assumed it was an Arabian plant. When the Swedish botanist Carl Linnaeus gave it a scientific name in 1753, he called it *Coffea arabica*, and the name stuck even after its real homeland became clear.
+
+### When did the first coffeehouses open in Europe?
+
+Around the middle of the 17th century. Most sources say Venice had coffeehouses by about 1645, and England's first opened in Oxford around 1650. The exact dates vary depending on what a source counts as a coffeehouse.
 
 If you enjoyed following a word from Arabic into other languages, the numbers you write every day have a similar story: [Where do Arabic numerals come from?](/en/articles/origin-of-arabic-numerals/)
