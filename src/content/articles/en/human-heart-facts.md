@@ -3,7 +3,7 @@ title: "The Human Heart: Where It Is, How It Works and Facts"
 description: "Where is the human heart located, left or right? Learn the heart's size, its four chambers, how it pumps blood, how many times it beats a day, and more."
 category: body
 date: 2026-10-30
-updated: 2026-11-19
+updated: 2026-12-28
 tags: ["human heart", "human body", "circulation", "anatomy", "science facts"]
 keywords: ["human heart", "where is the heart located", "is the heart on the left side", "how many times does the heart beat a day", "chambers of the heart"]
 ---
@@ -18,7 +18,7 @@ So is the heart on the left side? Mostly in the centre, leaning left. A small nu
 
 ## How big is the heart?
 
-Make a tight fist. An adult heart is about that size. It weighs around 250 to 350 grams, depending on body size. It sits inside a double-layered sac called the pericardium, which protects it and cuts down friction as it beats thousands of times an hour.
+Make a tight fist. An adult heart is about that size. It usually weighs somewhere between 200 and 425 grams, averaging about 280 grams in adults, depending on body size; on average a man's heart is a little heavier than a woman's. It sits inside a double-layered sac called the pericardium, which protects it and cuts down friction as it beats thousands of times an hour.
 
 ## The four chambers of the heart
 
@@ -42,6 +42,18 @@ Think of the heart as **two pumps joined together**. The right side sends tired,
 What tells the heart when to beat? Not your brain, surprisingly. The heart has its own electrical system, which starts in a small cluster of cells called the sinoatrial (SA) node. It acts as a built-in pacemaker, which is why your heart keeps time while you sleep or concentrate on homework.
 
 > **Did you know?** An adult heart beats **about 100,000 times a day**, more than 2 billion times over an average lifetime. At rest it pumps about 5 litres of blood every minute, which adds up to roughly 7,000 litres a day.
+
+## Blood vessels: the roads to and from the heart
+
+The heart needs a network of tubes to carry the blood it pumps. These blood vessels come in three kinds, each with a clear job:
+
+| Type | Job | What it is like |
+| --- | --- | --- |
+| Arteries | Carry blood away from the heart to the body | Thick, stretchy walls, because blood surges through them under high pressure |
+| Veins | Bring blood back to the heart | Thinner walls; many have valves that stop blood flowing backwards |
+| Capillaries | Link the smallest arteries to the smallest veins | Extremely thin, so oxygen and nutrients can pass through to the cells |
+
+A common exam mistake is to think arteries always carry oxygen-rich blood and veins always carry oxygen-poor blood. The real rule is about direction, not content: arteries leave the heart, veins return to it. That is why the pulmonary artery carries oxygen-poor blood from the heart to the lungs, and the pulmonary veins bring oxygen-rich blood from the lungs back to the heart.
 
 ## How many times does the heart beat per minute?
 
@@ -67,6 +79,10 @@ For more about the body, read [how many bones are in the human body](/en/article
 
 Heart muscle is a special kind of muscle, packed with mitochondria, the parts of a cell that produce energy. It has its own generous blood supply through the coronary arteries, and it gets a tiny rest, a fraction of a second, between every beat. Those short breaks add up over a day.
 
+### Why do the veins in my wrist look blue if blood is red?
+
+Blood is always red: dark red in veins and brighter in arteries. The blue comes from the way light travels into skin and bounces back out. Skin absorbs much of the red light and reflects more of the blue, so veins close to the surface look blue or greenish.
+
 ### When does a baby's heart start beating?
 
-Very early, in the first weeks of pregnancy, before many other organs have finished forming. It is one of the first organs to start working, and it keeps going for a lifetime.
+Very early, about three weeks after fertilisation, around day 22, before many other organs have finished forming. It is one of the first organs to start working, and it keeps going for a lifetime.
