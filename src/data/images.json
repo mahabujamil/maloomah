@@ -191,6 +191,18 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Monarch_butterfly_after_emerging_from_chrysalis_(27850956870).jpg"
   },
+  "camel-facts": {
+    "alt": {
+      "ar": "قافلة من الجمال العربية وحيدة السنام تسير في محمية ضانا بالأردن",
+      "en": "A line of one-humped Arabian camels walking in Dana Reserve, Jordan"
+    },
+    "title": "Camels in Dana Reserve 02",
+    "creator": "Bernard Gagnon",
+    "creatorUrl": "",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Camels_in_Dana_Reserve_02.jpg"
+  },
   "car-dashboard-warning-lights": {
     "alt": {
       "ar": "لوحة عدادات سيارة حديثة تضيء عليها مجموعة من الإشارات التحذيرية باللونين الأحمر والكهرماني",
@@ -1667,6 +1679,18 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Hubble_Globes_of_Mars.jpg"
   },
+  "planet-saturn-facts": {
+    "alt": {
+      "ar": "كوكب زحل وحلقاته الجليدية كما صوّرته مركبة كاسيني",
+      "en": "Planet Saturn and its icy rings as imaged by the Cassini spacecraft"
+    },
+    "title": "Saturn during Equinox",
+    "creator": "NASA / JPL / Space Science Institute",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg"
+  },
   "receiver-iptv-server-codes": {
     "alt": {
       "ar": "أطباق لاقطة كثيرة على أسطح منازل مدينة عربية قديمة",
@@ -1774,6 +1798,18 @@
     "license": "Public Domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Leaf_cutter_ants_arp.jpg"
+  },
+  "school-radio-about-diligence": {
+    "alt": {
+      "ar": "فصل دراسي هادئ بمقاعد خشبية وسبورة خضراء ينتظر طلابه المجتهدين",
+      "en": "A quiet classroom with wooden desks and a green chalkboard waiting for its students"
+    },
+    "title": "Grande salle ENC n1",
+    "creator": "Marie-Lan Nguyen",
+    "creatorUrl": "",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Grande_salle_ENC_n1.jpg"
   },
   "school-radio-about-discipline": {
     "alt": {

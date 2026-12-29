@@ -3,7 +3,7 @@ title: "Animal Quiz Questions and Answers for Kids and Students"
 description: "Animal quiz questions and answers: 40+ easy, medium and hard questions, true-or-false rounds and an animal classification table for classroom quizzes."
 category: animals
 date: 2026-11-09
-updated: 2026-11-19
+updated: 2026-12-29
 tags: ["Quiz questions", "Animals", "Kids quiz", "Student resources", "Questions and answers"]
 keywords: ["animal quiz questions and answers", "animal quiz for kids", "animal trivia questions", "easy animal quiz questions", "hard animal quiz questions"]
 ---
@@ -40,7 +40,7 @@ This set is aimed at middle-school students. Instead of just asking for a name, 
 2. How many hearts does an octopus have?
    Three: two pump blood to the gills, and one pumps it around the rest of the body.
 3. What does a camel store in its hump?
-   **Fat**, not water. It uses the fat for energy when food is scarce, which settles the question we started with.
+   **Fat**, not water. It uses the fat for energy when food is scarce, which settles the question we started with. There is much more on how camels cope with the desert in [camel facts](/en/articles/camel-facts/).
 4. Is a whale a fish?
    No. Whales are mammals: they breathe air with lungs, give birth to live young and feed them milk.
 5. Which bird can fly backwards?
@@ -59,6 +59,12 @@ This set is aimed at middle-school students. Instead of just asking for a name, 
     **Cartilage**, a flexible material like the one in human ears and noses, not bone.
 12. How do fish breathe?
     With gills, which take in oxygen dissolved in the water.
+13. Why don't a camel's feet sink into sand?
+    They are wide and soft, and they spread out when they press down, so the camel's weight is shared over a bigger area.
+14. What is unusual about a camel's red blood cells?
+    They are oval rather than round, unlike those of most mammals, so they keep flowing even when the camel is short of water.
+15. How many chambers does a camel's stomach have?
+    Three main ones. Camels chew the cud like cows, but because of this scientists don't count them as true ruminants.
 
 The whale and frog questions are really about animal groups rather than individual animals, and that is the kind of question that turns up again and again in science tests.
 
@@ -81,7 +87,7 @@ Secondary students and general-knowledge contests need questions that only someo
 
 The egg-laying mammals question catches adults out too, since most of us learned that mammals give birth to live young. If the platypus and the water bear caught your interest, there are plenty more like them in [the strangest animals in the world](/en/articles/strangest-animals-in-the-world/).
 
-> **Did you know?** A blue whale's tongue alone can weigh about as much as an elephant, and its heart is roughly the size of a small car. Yet this giant feeds on tiny animals called krill.
+> **Did you know?** A blue whale's tongue alone can weigh about as much as an elephant, and its heart is roughly the size of a golf cart, weighing hundreds of kilograms. Yet this giant feeds on tiny animals called krill.
 
 ## True or false animal questions
 
