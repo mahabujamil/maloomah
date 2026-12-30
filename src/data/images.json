@@ -755,6 +755,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Winter_auf_dem_Melpertser_Rasenberg.jpg"
   },
+  "essay-about-work": {
+    "alt": {
+      "ar": "مزارعون يعملون في حصاد القمح ودرسه في الحقل",
+      "en": "Farm workers harvesting and threshing wheat in a field"
+    },
+    "title": "Wheat harvest 1",
+    "creator": "Doaa Adel",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wheat_harvest_1.jpg"
+  },
   "facebook-monetization": {
     "alt": {
       "ar": "هاتف ذكي تظهر على شاشته تطبيقات التواصل الاجتماعي ومنها فيسبوك",
@@ -1618,6 +1630,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Bryum_capillare_leaf_cells.jpg"
+  },
+  "parts-of-the-ear": {
+    "alt": {
+      "ar": "مجسم تشريحي للأذن البشرية يوضح الأذن الخارجية والوسطى والداخلية",
+      "en": "Anatomical model of the human ear showing the outer, middle and inner ear"
+    },
+    "title": "Model of human ear",
+    "creator": "RWhitwam",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Model_of_human_ear.jpg"
   },
   "parts-of-the-eye": {
     "alt": {
@@ -2926,6 +2950,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Alembics_owned_by_Joseph_Black,_National_Museum_of_Scotland.jpg"
+  },
+  "who-is-marie-curie": {
+    "alt": {
+      "ar": "ماري كوري وزوجها بيير كوري في مختبرهما في باريس",
+      "en": "Marie Curie and Pierre Curie in their laboratory in Paris"
+    },
+    "title": "Pierre and Marie Curie",
+    "creator": "Unknown photographer",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Pierre_and_Marie_Curie.jpg"
   },
   "why-do-birds-migrate": {
     "alt": {

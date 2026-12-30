@@ -3,7 +3,7 @@ title: "How Many Planets Are in the Solar System? 8 or 9, in Order"
 description: "How many planets are in our solar system, and why isn't Pluto a planet? The eight planets in order from the Sun, with key facts about each one."
 category: space
 date: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-30
 tags: ["solar system", "planets", "Pluto", "space", "for students"]
 keywords: ["how many planets are in the solar system", "planets in order from the sun", "why is pluto not a planet", "8 or 9 planets", "largest planet in the solar system"]
 ---
@@ -57,6 +57,25 @@ The first four planets are called the inner or rocky planets. They are fairly sm
 Past Mars lies the asteroid belt, and beyond it the outer giants. Jupiter and Saturn are gas giants, Uranus and Neptune are ice giants, and none of them has a solid surface you could stand on.
 
 > **Did you know?** A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once on its axis, but only about 225 days to go around the Sun. On top of that, it spins the opposite way to most planets.
+
+## How long is a year on each planet?
+
+A planet's year is the time it takes to go once around the Sun. The farther a planet is from the Sun, the longer its path and the slower it moves, so the longer its year. Mercury finishes a year in under three Earth months, while Neptune needs about 165 of our years.
+
+Astronomers measure these distances in **astronomical units** (AU). One AU is the average distance between Earth and the Sun, about 150 million kilometres. So when we say Jupiter is 5.2 AU from the Sun, we mean it is roughly five times farther out than Earth.
+
+| Planet | Average distance from the Sun (AU) | Length of one year |
+| --- | --- | --- |
+| Mercury | 0.39 | 88 Earth days |
+| Venus | 0.72 | 225 Earth days |
+| Earth | 1 | about 365¼ days |
+| Mars | 1.52 | 687 Earth days |
+| Jupiter | 5.2 | about 12 Earth years |
+| Saturn | 9.5 | about 29.5 Earth years |
+| Uranus | 19.2 | about 84 Earth years |
+| Neptune | 30.1 | about 165 Earth years |
+
+Notice the big jump after Mars: the gap between Mars and Jupiter is larger than the whole distance from the Sun to Mars. That is why the inner planets look crowded together in diagrams while the outer ones are spread far apart.
 
 ## Is there a Planet Nine?
 
