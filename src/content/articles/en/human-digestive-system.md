@@ -3,7 +3,7 @@ title: "The Human Digestive System: Organs and Functions"
 description: "Learn the human digestive system in detail: its organs and what each one does, the journey of food from mouth to intestines, and the digestive enzymes."
 category: body
 date: 2026-11-07
-updated: 2026-11-19
+updated: 2026-12-31
 tags: ["Digestive system", "Human body", "Digestion", "Science", "Student resources"]
 keywords: ["human digestive system", "digestive system organs and functions", "digestive system for kids", "parts of the digestive system", "digestive enzymes"]
 ---
@@ -26,13 +26,13 @@ Here are the organs food passes through, in order:
 | Pharynx | Shared passage for food and air | The epiglottis covers the windpipe when you swallow |
 | Oesophagus | Muscular tube that carries food to the stomach | About 25 cm long in adults |
 | Stomach | Stores food and mixes it with gastric juice | Releases hydrochloric acid and the enzyme pepsin |
-| Small intestine | Finishes digestion and absorbs nutrients | The longest part of the tract, about 6 to 7 metres |
+| Small intestine | Finishes digestion and absorbs nutrients | The longest part of the tract: about 6 to 7 metres when measured after death, shorter in a living body |
 | Large intestine | Absorbs water and salts; forms waste | About 1.5 metres long, and wider than the small intestine |
 | Rectum and anus | Store waste, then expel it | The end of the digestive tract |
 
-So the longest organ in the system is the small intestine. In an adult it runs to about 6 to 7 metres, and it only fits inside the abdomen because it is coiled up tightly.
+So the longest organ in the system is the small intestine, and it only fits inside the abdomen because it is coiled up tightly. The well-known figure of 6 to 7 metres mostly comes from measurements taken after death, when its muscles are completely relaxed. In a living person the muscle in its wall keeps it slightly tensed, so it is shorter; many recent studies put it at roughly 3 to 5 metres, depending on the person and how it is measured. That's why two books can give different numbers and both be right.
 
-The small intestine has three sections: the **duodenum** first, where pancreatic juice and bile flow in, then the jejunum, then the ileum. Its inner wall is packed with tiny finger-like bumps called **villi**. Why bother with bumps? Because nutrients are absorbed through the surface of the wall, and every fold and bump adds surface. A fluffy towel soaks up water faster than a smooth cloth of the same size for exactly the same reason.
+The small intestine has three sections: the **duodenum** first, where pancreatic juice and bile flow in, then the jejunum, then the ileum. Its inner wall is packed with tiny finger-like bumps called **villi**. Why bother with bumps? Because nutrients are absorbed through the surface of the wall, and every fold and bump adds surface. A fluffy towel soaks up water faster than a smooth cloth of the same size for exactly the same reason. Each cell on a villus is covered in even tinier projections called microvilli, which multiply the area again. A 2014 study estimated the inner surface of the small intestine at about 30 square metres, roughly half a badminton court, folded into a tube inside your abdomen.
 
 ## The accessory organs
 
@@ -76,6 +76,20 @@ The two support each other. Chewing makes the pieces smaller, which gives the en
 | Trypsin | Pancreas | Continues digesting protein |
 
 Notice what bile actually does. It doesn't digest fat itself; it breaks fat into small droplets so that lipase can digest it more easily, a bit like washing-up liquid breaking a greasy patch on a plate into droplets that rinse away. If you're wondering which organ is the largest in the whole body, not just inside it, read: [What is the largest organ in the human body?](/en/articles/largest-organ-in-the-human-body/)
+
+## Questions students ask about digestion
+
+### Where does digestion start and finish?
+
+It starts in the mouth, with chewing and the amylase in saliva, and it is completed in the small intestine, where most nutrients are absorbed. The large intestine hardly digests anything; its job is to take back water and salts and form waste.
+
+### How long does food stay in the stomach?
+
+It depends on the size and type of the meal, but usually a few hours. Drinks and light snacks leave sooner, while meals rich in fat and protein stay longer.
+
+### What is the appendix?
+
+It's a small, finger-shaped tube, closed at one end, attached to the start of the large intestine in the lower right part of the abdomen. Food doesn't pass through it, and scientists still aren't fully sure what it does, though some think it may shelter helpful gut bacteria.
 
 ## How to keep your digestive system healthy
 

@@ -971,6 +971,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Two_Trezor_One_hardware_wallets_and_a_5BTC_Casascius_physical_coin_by_Gage_Skidmore.jpg"
   },
+  "house-of-wisdom": {
+    "alt": {
+      "ar": "منمنمة عربية من مخطوطة لمقامات الحريري نُسخت عام 1334م، تصوّر أصدقاء يزورون أبا زيد في بيته",
+      "en": "Medieval Arabic miniature from a 1334 manuscript of al-Hariri's Maqamat, showing friends visiting Abu Zayd"
+    },
+    "title": "Visit of the friends to Abu Zayd despite his alleged ill state. Maqamat Al-Hariri, Mamluk Cairo, 1334 CE, Austrian National Library (ANL)",
+    "creator": "1334 artist",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Visit_of_the_friends_to_Abu_Zayd_despite_his_alleged_ill_state._Maqamat_Al-Hariri,_Mamluk_Cairo,_1334_CE,_Austrian_National_Library_(ANL).jpg"
+  },
   "how-are-exchange-rates-determined": {
     "alt": {
       "ar": "عملات ورقية ومعدنية من دول مختلفة",
@@ -2339,6 +2351,18 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:The_alphabet_in_Thuluth_script_by_%27Ala%27_al-Din_Tabrizi.jpg"
   },
+  "types-of-climate": {
+    "alt": {
+      "ar": "خريطة العالم تُظهر الأقاليم المناخية بحسب تصنيف كوبن بألوان مختلفة",
+      "en": "World map showing the Köppen climate zones in different colours"
+    },
+    "title": "Koppen classification world map 1991-2020 -3C borderless",
+    "creator": "Monthly temperature and precipitation gridded data are sourced from: Beck, H.E., McVicar, T.R., Vergopolan, N., Alexis, B., Lutsko, N.J., Dufour, A., Zeng, Z., Jian, X., van Dijk, A.I.J.M., Miralles, D.G.",
+    "creatorUrl": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Koppen_classification_world_map_1991-2020_-3C_borderless.png"
+  },
   "types-of-headaches": {
     "alt": {
       "ar": "رسم توضيحي لأماكن ألم أنواع الصداع: التوتري والنصفي والعنقودي",
@@ -2770,6 +2794,18 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Light_bulb_in_grandfather%27s_lamp.jpg"
+  },
+  "who-invented-the-microscope": {
+    "alt": {
+      "ar": "مجهر مركب نحاسي قديم بجانب صندوقه الخشبي في متحف",
+      "en": "An antique brass compound microscope beside its wooden case in a museum"
+    },
+    "title": "Leiden Museum Boerhaave microscoop 071815 05",
+    "creator": "Hnapel",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leiden_Museum_Boerhaave_microscoop_071815_05.jpg"
   },
   "who-invented-the-printing-press": {
     "alt": {
