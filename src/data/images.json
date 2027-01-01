@@ -1979,6 +1979,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Close-up_of_calendar_in_Spanish_-_Calendario_en_espa%C3%B1ol.jpg"
   },
+  "school-radio-about-optimism": {
+    "alt": {
+      "ar": "شروق الشمس فوق بحر من الغيوم، رمز للأمل والتفاؤل",
+      "en": "The sun rising over a sea of clouds, a symbol of hope and optimism"
+    },
+    "title": "Sun rising over a blanket of clouds, Nandi Hills, Karnataka (edit)",
+    "creator": "Original: Sri Chakra Pranav Derivative work: UnpetitproleX",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun_rising_over_a_blanket_of_clouds,_Nandi_Hills,_Karnataka_(edit).jpg"
+  },
   "school-radio-about-patience": {
     "alt": {
       "ar": "أشجار زيتون معمّرة في بستان، والزيتون يحتاج إلى سنوات من الصبر قبل أن يثمر",
@@ -2375,6 +2387,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Pain_distribution_primary_headache_types.png"
   },
+  "types-of-pollution": {
+    "alt": {
+      "ar": "دخان يتصاعد من مداخن محطة كهرباء فوق خزان ماء عند الغروب، مثال على تلوث الهواء",
+      "en": "Smoke rising from power station chimneys over a reservoir at sunset, an example of air pollution"
+    },
+    "title": "Reftinsky reservoir of Sverdlovsk region",
+    "creator": "Vasily Iakovlev",
+    "creatorUrl": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Reftinsky_reservoir_of_Sverdlovsk_region.jpg"
+  },
   "types-of-rocks": {
     "alt": {
       "ar": "كتل من أنواع مختلفة من الصخور مثل الغرانيت والحجر الرملي معروضة في حديقة",
@@ -2506,6 +2530,18 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Lightning_Pritzerbe_01_(MK).jpg"
+  },
+  "what-is-an-atom": {
+    "alt": {
+      "ar": "نموذج ثلاثي الأبعاد لذرة الأكسجين تظهر فيه النواة بالبروتونات الموجبة والنيوترونات، والإلكترونات السالبة تدور حولها",
+      "en": "A 3D model of an oxygen atom showing the nucleus of positive protons and neutrons, with negative electrons orbiting around it"
+    },
+    "title": "Átomo de óxigeno positivonegativoneutro",
+    "creator": "Autore del file originale File:Átomo de óxigeno.png è User:GersonBenavides",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%81tomo_de_%C3%B3xigeno_positivonegativoneutro.png"
   },
   "what-is-artificial-intelligence": {
     "alt": {

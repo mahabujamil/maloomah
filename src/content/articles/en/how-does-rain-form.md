@@ -3,12 +3,12 @@ title: "How Does Rain Form? The Science of a Raindrop, Simply"
 description: "How does rain form in clouds? A simple guide to the water cycle, condensation, how droplets grow until they fall, types of rainfall, and rain vs hail vs snow."
 category: environment
 date: 2026-10-31
-updated: 2026-11-19
+updated: 2027-01-01
 tags: ["rain", "weather", "water cycle", "clouds"]
 keywords: ["how does rain form", "how does rain form in clouds", "how does rain form step by step", "how does rain form for kids", "water cycle"]
 ---
 
-Watch a classroom window on a wet morning. Drops land on the glass, slide, bump into each other, merge into bigger drops and finally run down. Something very similar is happening inside the clouds overhead. So how does rain form? In short, **water evaporates and rises with the air, cools and condenses into tiny droplets that make clouds, and those droplets grow until the air can no longer hold them up**. Every rainy season people start searching for "rain" and "weather tomorrow", so it's worth following one drop from the sea to the sky and back again.
+Watch a classroom window on a wet morning. Drops land on the glass, slide, bump into each other, merge into bigger drops and finally run down. Something very similar is happening inside the clouds overhead. So how does rain form? In short, **water evaporates and rises with the air, cools and condenses into tiny droplets that make clouds, and those droplets grow until the air can no longer hold them up**. Winter is when students ask about rain the most, so it's worth following one drop from the sea to the sky and back again.
 
 ## The water cycle: where does rainwater come from?
 
@@ -27,7 +27,7 @@ Up in the sky there's no glass, though, and vapour still needs something to cond
 
 ## How does rain form in clouds?
 
-Cloud droplets are so light that rising air keeps them aloft, which is why plenty of clouds drift past without a drop of rain. To become a raindrop heavy enough to fall, a droplet has to grow roughly a million times in volume. There are two main ways that happens, and which one wins depends on how cold the cloud is.
+Cloud droplets are so light that rising air keeps them aloft, which is why plenty of clouds drift past without a drop of rain. To become a raindrop heavy enough to fall, a droplet has to grow roughly a million times in volume. That means its diameter gets about a hundred times bigger, and it takes something like a million cloud droplets to build a single raindrop. There are two main ways that happens, and which one wins depends on how cold the cloud is.
 
 ### 1. Collision and coalescence in warm clouds
 
@@ -38,6 +38,19 @@ Droplets move around inside the cloud, bump into each other and merge, much like
 High in many clouds the temperature is below freezing. Ice crystals sit there alongside "supercooled" water droplets that haven't frozen yet, and the crystals grow quickly at the droplets' expense before they start to fall. If they pass through warmer air on the way down, they melt and arrive as rain. If the air stays cold all the way to the ground, they arrive as snow. Scientists call this the **Bergeron process**, and it produces most of the rain in mid-latitude regions.
 
 > **Did you know?** Raindrops aren't teardrop-shaped, despite how we draw them. Small drops are nearly round, while larger ones get flattened underneath by air resistance as they fall, looking more like a bean or a hamburger bun.
+
+## How big are raindrops, and how fast do they fall?
+
+Not all drops are the same, and size explains the difference between a fine drizzle that barely dampens your clothes and a downpour that hammers on a car roof. Bigger drops fall faster than small ones, because their weight grows faster than the air resistance pushing back on them. These are approximate figures used by meteorologists:
+
+| Type of drop | Approx. diameter | Approx. falling speed |
+| --- | --- | --- |
+| Cloud droplet | About 0.02 mm | About 1 cm per second, so it stays aloft |
+| Drizzle drop | About 0.5 mm | About 2 m per second |
+| Typical raindrop | About 2 mm | About 6–7 m per second |
+| Largest raindrops | About 5 mm | About 9 m per second, over 30 km/h |
+
+Drops can't keep growing forever, though. Once a drop is more than a few millimetres across it becomes unstable and breaks apart into smaller drops on the way down, which is why you never see raindrops the size of grapes.
 
 ## Types of rainfall
 
@@ -69,7 +82,7 @@ In many clouds the droplets stay too small to fall, or they evaporate in dry air
 
 ### What is acid rain?
 
-Rain that is more acidic than normal because of polluting gases such as sulphur dioxide and nitrogen oxides from burning fuel. It can damage trees, lakes and buildings.
+Rain that is more acidic than normal because of polluting gases such as sulphur dioxide and nitrogen oxides from burning fuel. It can damage trees, lakes and buildings, and it's one of the effects of air pollution covered in our lesson on [types of pollution](/en/articles/types-of-pollution/).
 
 ### What is artificial rain (cloud seeding)?
 
