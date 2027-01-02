@@ -3,7 +3,7 @@ title: "Highest Mountain in the World: Mount Everest Facts"
 description: "What is the highest mountain in the world? Mount Everest's exact height, where it is, who climbed it first, the 10 highest peaks, and the one taller from base."
 category: geography
 date: 2026-10-31
-updated: 2026-11-19
+updated: 2027-01-02
 tags: ["mountains", "Everest", "geography", "Himalayas"]
 keywords: ["highest mountain in the world", "highest mountain in the world location", "highest mountain in the world list", "highest mountain in the world from base to peak", "mount everest height"]
 ---
@@ -50,6 +50,22 @@ Put the ten highest mountains on a world map and they cluster together in one co
 | 10 | Annapurna | 8,091 | Nepal |
 
 Everest's height is rounded here to 8,849 metres. The number two, K2, is a good reminder that height isn't everything: it's widely considered harder and more dangerous to climb than Everest, even though it's lower.
+
+## The highest mountain on each continent
+
+Exams often ask for the highest mountain in Africa, Europe or another continent, so here are the tallest peaks on all seven. Climbers call this list the Seven Summits.
+
+| Continent | Highest mountain | Approximate height (m) | Country |
+| --- | --- | --- | --- |
+| Asia | Everest | 8,849 | Nepal / China |
+| South America | Aconcagua | 6,961 | Argentina |
+| North America | Denali | 6,190 | United States (Alaska) |
+| Africa | Kilimanjaro | 5,895 | Tanzania |
+| Europe | Elbrus | 5,642 | Russia |
+| Antarctica | Vinson | 4,892 | Antarctica |
+| Australia | Kosciuszko | 2,228 | Australia |
+
+Different surveys disagree by a few metres, so don't be surprised to see slightly different figures elsewhere. If the continent is taken as Oceania and includes the island of New Guinea, its highest point becomes Puncak Jaya, at about 4,884 metres. Kilimanjaro has a record of its own: it's the world's highest free-standing mountain, rising alone rather than as part of a range.
 
 ## Is any mountain taller than Everest?
 

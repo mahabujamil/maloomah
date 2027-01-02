@@ -395,6 +395,18 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Banat_Souad_calligraphy.png"
   },
+  "essay-about-bullying": {
+    "alt": {
+      "ar": "فصل دراسي فارغ رُفعت فيه الكراسي فوق الطاولات بعد انتهاء اليوم الدراسي",
+      "en": "An empty classroom with chairs stacked on the desks after the school day"
+    },
+    "title": "Empty classroom 2020",
+    "creator": "Dobrislava",
+    "creatorUrl": "",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Empty_classroom_2020.jpg"
+  },
   "essay-about-cleanliness": {
     "alt": {
       "ar": "يدان مغطاتان برغوة الصابون تحت صنبور الماء أثناء غسلهما",
@@ -874,6 +886,18 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Frogspawn_and_tadpoles_-_geograph.org.uk_-_6400524.jpg"
+  },
+  "general-knowledge-questions-for-kids": {
+    "alt": {
+      "ar": "مجسم الكرة الأرضية يظهر قارة آسيا على خلفية صفراء",
+      "en": "A classroom globe showing Asia against a yellow background"
+    },
+    "title": "Globe with yellow background 2",
+    "creator": "Wendy Cope",
+    "creatorUrl": "",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Globe_with_yellow_background_2.jpg"
   },
   "geography-quiz-questions-and-answers": {
     "alt": {
@@ -1426,6 +1450,18 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Il_cuore.jpg"
+  },
+  "layers-of-the-atmosphere": {
+    "alt": {
+      "ar": "طبقات الغلاف الجوي للأرض فوق السحب كما تظهر من محطة الفضاء الدولية",
+      "en": "Layers of Earth's atmosphere above the clouds, seen from the International Space Station"
+    },
+    "title": "Top of Atmosphere",
+    "creator": "NASA Earth Observatory",
+    "creatorUrl": "",
+    "license": "Public Domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Top_of_Atmosphere.jpg"
   },
   "layers-of-the-earth": {
     "alt": {
